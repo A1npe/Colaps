@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="colaps.png" width="128" alt="Colaps logo" />
+</p>
+
 # Colaps — v0.5 Beta
 
 **Colaps** is a lightweight desktop game information catalog built with Python (`tkinter` + standard library only). No buying or downloading — strictly for browsing, comparing, and reviewing games.
